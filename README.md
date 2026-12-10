@@ -29,6 +29,3 @@ Esta actividad permite poner en práctica el manejo de controles, eventos, valid
 <img width="1917" height="1076" alt="Captura de pantalla 2026-12-10 183308" src="https://github.com/user-attachments/assets/b485994f-50aa-43e1-bca1-541e86b08aae" />
 <img width="1917" height="1078" alt="Captura de pantalla 2026-12-10 173531" src="https://github.com/user-attachments/assets/d437dae1-4f90-4293-9b4d-8e71229d0671" />
 <img width="1917" height="1078" alt="Captura de pantalla 2026-12-10 183325" src="https://github.com/user-attachments/assets/7667f88f-e828-4840-ac6c-6fd4ab0e5736" />
-
-
-Agregar las evidencias del programa en ejecución, mostrando el registro del préstamo, la devolución y las validaciones de los datos.
