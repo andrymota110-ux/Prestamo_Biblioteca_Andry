@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "WindowsFormsApp5.slnx",
+    "projects": [
+      "WindowsFormsApp5\\WindowsFormsApp5.csproj"
+    ]
+  }
+}
